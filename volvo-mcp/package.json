@@ -1,0 +1,22 @@
+{
+  "name": "volvo-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the Volvo Cars API (Connected Vehicle, Energy, Location)",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "volvo-mcp": "src/server.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "login": "node src/login.js",
+    "test": "node test/mock-test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}
